@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Batch normalization improves neural network training by reducing internal covariate shift.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A attributes the performance and training speed gains of batch normalization directly to the reduction of internal covariate shift during training. In contrast, Paper B explicitly disputes this mechanism, demonstrating through experiments that the distributional stability of layer inputs has little to do with its success and that the benefits actually stem from smoothing the optimization landscape."
+}

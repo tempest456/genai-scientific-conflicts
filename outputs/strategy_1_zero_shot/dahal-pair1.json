@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether public debt-to-GDP ratios exceeding 90 percent consistently and substantially reduce real GDP growth.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A claims that public debt-to-GDP ratios above 90 percent lead to a dramatic decline in average real GDP growth based on a multi-country dataset. Paper B re-analyzes the data and argues that coding errors, selective data exclusion, and unconventional weighting in Paper A caused these results. When these errors are corrected, Paper B finds that average growth for countries with debt over 90 percent is much higher and not dramatically different from lower debt periods."
+}

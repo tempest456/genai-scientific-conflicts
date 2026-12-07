@@ -1,0 +1,83 @@
+[
+  {
+    "pair_id": "dahal-pair1",
+    "strategy": "strategy_1_zero_shot",
+    "model": "gemini-3.5-flash-lite",
+    "output_file": "outputs/strategy_1_zero_shot/dahal-pair1.json",
+    "conflicting_claim": "Whether public debt-to-GDP ratios exceeding 90 percent consistently and substantially reduce real GDP growth.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A claims that public debt-to-GDP ratios above 90 percent lead to a dramatic decline in average real GDP growth based on a multi-country dataset. Paper B re-analyzes the data and argues that coding errors, selective data exclusion, and unconventional weighting in Paper A caused these results. When these errors are corrected, Paper B finds that average growth for countries with debt over 90 percent is much higher and not dramatically different from lower debt periods."
+  },
+  {
+    "pair_id": "dahal-pair1",
+    "strategy": "strategy_2_few_shot",
+    "model": "gemini-3.5-flash-lite",
+    "output_file": "outputs/strategy_2_few_shot/dahal-pair1.json",
+    "conflicting_claim": "Public debt loads greater than 90 percent of GDP consistently and severely reduce real GDP growth.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A claims that public debt-to-GDP ratios exceeding 90 percent are associated with a sharp drop in median growth rates. Paper B attempts to replicate these findings and fails, discovering that coding errors, data exclusions, and weighting issues distorted the original results. When these errors are corrected, countries with debt over 90 percent exhibit an average growth rate of 2.2 percent rather than a negative growth rate."
+  },
+  {
+    "pair_id": "dahal-pair1",
+    "strategy": "strategy_3_structured_evidence",
+    "model": "gemini-3.5-flash-lite",
+    "output_file": "outputs/strategy_3_structured_evidence/dahal-pair1.json",
+    "conflicting_claim": "Whether public debt-to-GDP ratios exceeding 90 percent consistently lead to a sharp decline or negative average real GDP growth.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A claims that public debt exceeding 90 percent of GDP causes median growth rates to drop significantly, notably resulting in negative average growth. Paper B attempts to replicate these findings and discovers that coding errors, selective data exclusion, and weighting issues invalidated the original calculations. When these errors are corrected, average growth for countries with debt over 90 percent is actually positive at 2.2 percent rather than -0.1 percent, thereby failing to support the original threshold claim."
+  },
+  {
+    "pair_id": "dahal-pair2",
+    "strategy": "strategy_1_zero_shot",
+    "model": "gemini-3.5-flash-lite",
+    "output_file": "outputs/strategy_1_zero_shot/dahal-pair2.json",
+    "conflicting_claim": "Whether the ultra-diffuse galaxy NGC 1052\u2013DF2 lacks dark matter and has an abnormally low dark-matter-to-stellar-mass ratio.",
+    "conflict_type": "definition_scope_mismatch",
+    "explanation": "Paper A claims that NGC 1052\u2013DF2 lacks dark matter based on a distance estimate of 20 Mpc, yielding a mass ratio of order unity. Paper B argues that this anomaly stems from an overestimated distance and shows that a revised distance of 13 Mpc places the galaxy within normal parameters, with plenty of room for dark matter. The apparent disagreement is driven by differing distance assumptions that alter the derived mass and dark matter fractions."
+  },
+  {
+    "pair_id": "dahal-pair2",
+    "strategy": "strategy_2_few_shot",
+    "model": "gemini-3.5-flash-lite",
+    "output_file": "outputs/strategy_2_few_shot/dahal-pair2.json",
+    "conflicting_claim": "The ultra-diffuse galaxy NGC 1052\u2013DF2 lacks dark matter and has an M_halo/M_stars ratio of order unity.",
+    "conflict_type": "definition_scope_mismatch",
+    "explanation": "Paper A assumes a distance of 20 Mpc for NGC 1052\u2013DF2, leading to an extremely low mass estimate and a lack of dark matter. Paper B re-evaluates the distance to 13 Mpc, showing that the galaxy has normal properties and ample dark matter. The disagreement stems from differing foundational assumptions about the galaxy's distance, which changes the derived physical parameters."
+  },
+  {
+    "pair_id": "dahal-pair2",
+    "strategy": "strategy_3_structured_evidence",
+    "model": "gemini-3.5-flash-lite",
+    "output_file": "outputs/strategy_3_structured_evidence/dahal-pair2.json",
+    "conflicting_claim": "Whether the ultra-diffuse galaxy NGC 1052-DF2 lacks dark matter.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A estimates the total mass and dark matter content of NGC 1052-DF2 based on a distance measurement of 20 megaparsecs, concluding that the galaxy lacks dark matter. Paper B re-analyzes extant data and determines a shorter distance of 13 megaparsecs for the same galaxy. At this revised distance, the galaxy's calculated mass and structural properties align with standard expectations, meaning it contains a normal amount of dark matter."
+  },
+  {
+    "pair_id": "dahal-pair3",
+    "strategy": "strategy_1_zero_shot",
+    "model": "gemini-3.5-flash-lite",
+    "output_file": "outputs/strategy_1_zero_shot/dahal-pair3.json",
+    "conflicting_claim": "Batch Normalization's effectiveness is due to reducing internal covariate shift by stabilizing the distribution of layer inputs during training.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A originally proposed that Batch Normalization achieves its success by reducing internal covariate shift and stabilizing the input distributions of layers during training. In contrast, Paper B demonstrates that distributional stability has little to do with the success of BatchNorm. Instead, Paper B argues that BatchNorm is effective because it makes the optimization landscape significantly smoother."
+  },
+  {
+    "pair_id": "dahal-pair3",
+    "strategy": "strategy_2_few_shot",
+    "model": "gemini-3.5-flash-lite",
+    "output_file": "outputs/strategy_2_few_shot/dahal-pair3.json",
+    "conflicting_claim": "Batch normalization improves neural network training by reducing internal covariate shift.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A attributes the performance and training speed gains of batch normalization directly to the reduction of internal covariate shift during training. In contrast, Paper B explicitly disputes this mechanism, demonstrating through experiments that the distributional stability of layer inputs has little to do with its success and that the benefits actually stem from smoothing the optimization landscape."
+  },
+  {
+    "pair_id": "dahal-pair3",
+    "strategy": "strategy_3_structured_evidence",
+    "model": "gemini-3.5-flash-lite",
+    "output_file": "outputs/strategy_3_structured_evidence/dahal-pair3.json",
+    "conflicting_claim": "Whether Batch Normalization improves neural network training by reducing internal covariate shift or by making the optimization landscape significantly smoother.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A originally proposed that Batch Normalization accelerates deep network training by stabilizing the distribution of layer inputs, a phenomenon they termed internal covariate shift. In contrast, Paper B demonstrates through empirical analysis that this distributional stability has little to do with the success of the technique. Instead, Paper B concludes that Batch Normalization primarily succeeds by making the optimization landscape significantly smoother, thus contradicting the foundational mechanism proposed in Paper A."
+  }
+]

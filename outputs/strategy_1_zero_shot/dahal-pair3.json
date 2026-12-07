@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Batch Normalization's effectiveness is due to reducing internal covariate shift by stabilizing the distribution of layer inputs during training.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A originally proposed that Batch Normalization achieves its success by reducing internal covariate shift and stabilizing the input distributions of layers during training. In contrast, Paper B demonstrates that distributional stability has little to do with the success of BatchNorm. Instead, Paper B argues that BatchNorm is effective because it makes the optimization landscape significantly smoother."
+}

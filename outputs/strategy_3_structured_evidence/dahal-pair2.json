@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether the ultra-diffuse galaxy NGC 1052-DF2 lacks dark matter.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A estimates the total mass and dark matter content of NGC 1052-DF2 based on a distance measurement of 20 megaparsecs, concluding that the galaxy lacks dark matter. Paper B re-analyzes extant data and determines a shorter distance of 13 megaparsecs for the same galaxy. At this revised distance, the galaxy's calculated mass and structural properties align with standard expectations, meaning it contains a normal amount of dark matter."
+}

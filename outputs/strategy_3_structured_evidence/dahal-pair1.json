@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether public debt-to-GDP ratios exceeding 90 percent consistently lead to a sharp decline or negative average real GDP growth.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A claims that public debt exceeding 90 percent of GDP causes median growth rates to drop significantly, notably resulting in negative average growth. Paper B attempts to replicate these findings and discovers that coding errors, selective data exclusion, and weighting issues invalidated the original calculations. When these errors are corrected, average growth for countries with debt over 90 percent is actually positive at 2.2 percent rather than -0.1 percent, thereby failing to support the original threshold claim."
+}

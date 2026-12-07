@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether the ultra-diffuse galaxy NGC 1052\u2013DF2 lacks dark matter and has an abnormally low dark-matter-to-stellar-mass ratio.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A claims that NGC 1052\u2013DF2 lacks dark matter based on a distance estimate of 20 Mpc, yielding a mass ratio of order unity. Paper B argues that this anomaly stems from an overestimated distance and shows that a revised distance of 13 Mpc places the galaxy within normal parameters, with plenty of room for dark matter. The apparent disagreement is driven by differing distance assumptions that alter the derived mass and dark matter fractions."
+}

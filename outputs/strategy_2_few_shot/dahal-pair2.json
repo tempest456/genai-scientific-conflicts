@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "The ultra-diffuse galaxy NGC 1052\u2013DF2 lacks dark matter and has an M_halo/M_stars ratio of order unity.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A assumes a distance of 20 Mpc for NGC 1052\u2013DF2, leading to an extremely low mass estimate and a lack of dark matter. Paper B re-evaluates the distance to 13 Mpc, showing that the galaxy has normal properties and ample dark matter. The disagreement stems from differing foundational assumptions about the galaxy's distance, which changes the derived physical parameters."
+}

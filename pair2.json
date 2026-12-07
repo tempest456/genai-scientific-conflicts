@@ -1,0 +1,21 @@
+{
+  "pair_id": "dahal-pair2",
+  "domain": "astrophysics",
+  "paper_a": {
+    "title": "A galaxy lacking dark matter",
+    "authors": "Pieter van Dokkum, Shany Danieli, Yotam Cohen, Allison Merritt, Aaron J. Romanowsky, Roberto Abraham, Jean Brodie, Charlie Conroy, Deborah Lokhorst, Lamiya Mowla, Ewan O'Sullivan, Jielai Zhang",
+    "year": 2018,
+    "doi_or_url": "https://arxiv.org/abs/1803.10237"
+  },
+  "paper_b": {
+    "title": "A distance of 13 Mpc resolves the claimed anomalies of the galaxy lacking dark matter",
+    "authors": "Ignacio Trujillo, Michael A. Beasley, Alejandro Borlaff, Eleazar R. Carrasco, Antonela Monachesi, Mireia Montes, Lee R. Kelvin, Javier Roman, Nushkia Chamba, Giulia Iodice, Fernando Buitrago, Jorge Sanchez Almeida, Carlos Munoz-Tunon",
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1806.10141"
+  },
+  "conflicting_claim": "The ultra-diffuse galaxy NGC 1052-DF2 lies at a distance of ~20 Mpc and lacks dark matter, having a dark-matter-to-stellar mass ratio consistent with zero.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Main text & Extended Data Figure 2 (arXiv:1803.10237): Using surface brightness fluctuations and association with the NGC 1052 group, the authors adopt a distance of ~20 Mpc and measure the radial velocities of 10 globular clusters, finding an intrinsic velocity dispersion below 10.5 km/s and inferring a total mass within 7.6 kpc of < 3.4 x 10^8 solar masses, implying M_halo / M_stars is of order unity and consistent with zero.",
+  "evidence_b": "Sections 3-4 (arXiv:1806.10141): Applying five independent distance indicators—including the Tip of the Red Giant Branch (TRGB), globular cluster luminosity function, and planetary nebulae luminosity function—the authors revise the distance of NGC 1052-DF2 from 20 Mpc to 13.0 +/- 0.4 Mpc. At 13 Mpc, the inferred stellar mass drops while the dynamical-to-stellar mass ratio increases, resolving the globular cluster luminosity anomalies and restoring a normal dark matter halo fraction.",
+  "explanation": "van Dokkum et al. (2018) place NGC 1052-DF2 at ~20 Mpc and infer from low globular-cluster velocity dispersions that the galaxy contains virtually no dark matter. Trujillo et al. (2019) use five independent distance measurement methods to revise the distance to 13 Mpc, which lowers the estimated stellar mass and restores a standard dark-matter-to-stellar mass ratio."
+}

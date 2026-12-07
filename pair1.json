@@ -1,0 +1,21 @@
+{
+  "pair_id": "dahal-pair1",
+  "domain": "economics",
+  "paper_a": {
+    "title": "Growth in a Time of Debt",
+    "authors": "Carmen M. Reinhart, Kenneth S. Rogoff",
+    "year": 2010,
+    "doi_or_url": "https://www.nber.org/system/files/working_papers/w15639/w15639.pdf"
+  },
+  "paper_b": {
+    "title": "Does high public debt consistently stifle economic growth? A critique of Reinhart and Rogoff",
+    "authors": "Thomas Herndon, Michael Ash, Robert Pollin",
+    "year": 2014,
+    "doi_or_url": "https://peri.umass.edu/wp-content/uploads/joomla/images/WP322.pdf"
+  },
+  "conflicting_claim": "Public debt exceeding 90% of GDP causes average real GDP growth in advanced economies to collapse to -0.1% per year.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Section II.A, Figure 2 (AER 2010, p. 575; NBER WP 15639): Across 20 advanced economies from 1946 to 2009 (1,186 annual observations, including 96 above 90% debt/GDP), countries with public debt/GDP above 90% exhibit a mean real GDP growth rate of -0.1%, compared to roughly 3% to 4% in the 0-30%, 30-60%, and 60-90% debt brackets.",
+  "evidence_b": "Section 2 & Section 3, Tables 1-2 (PERI WP 322, pp. 4-11): Replicating Reinhart and Rogoff's spreadsheet identifies 110 rather than 96 country-years above 90% debt/GDP. Correcting (1) selective exclusion of postwar observations for Australia, Canada, and New Zealand, (2) a spreadsheet coding error omitting five countries from the average, and (3) equal weighting across countries rather than country-years raises average real GDP growth above 90% debt/GDP from -0.1% to +2.2%.",
+  "explanation": "Reinhart and Rogoff (2010) report that average real GDP growth falls to -0.1% once public debt exceeds 90% of GDP. Herndon, Ash, and Pollin (2014) replicate the underlying spreadsheet and demonstrate that the -0.1% result is an artifact of coding omissions, selective country exclusions, and equal country weighting; correcting these errors yields +2.2% average growth."
+}

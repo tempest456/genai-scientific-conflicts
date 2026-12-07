@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Public debt loads greater than 90 percent of GDP consistently and severely reduce real GDP growth.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A claims that public debt-to-GDP ratios exceeding 90 percent are associated with a sharp drop in median growth rates. Paper B attempts to replicate these findings and fails, discovering that coding errors, data exclusions, and weighting issues distorted the original results. When these errors are corrected, countries with debt over 90 percent exhibit an average growth rate of 2.2 percent rather than a negative growth rate."
+}

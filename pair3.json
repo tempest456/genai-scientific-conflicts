@@ -1,0 +1,21 @@
+{
+  "pair_id": "dahal-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+    "authors": "Sergey Ioffe, Christian Szegedy",
+    "year": 2015,
+    "doi_or_url": "https://arxiv.org/abs/1502.03167"
+  },
+  "paper_b": {
+    "title": "How Does Batch Normalization Help Optimization?",
+    "authors": "Shibani Santurkar, Dimitris Tsipras, Andrew Ilyas, Aleksander Madry",
+    "year": 2018,
+    "doi_or_url": "https://arxiv.org/abs/1805.11604"
+  },
+  "conflicting_claim": "Batch Normalization accelerates deep neural network training by reducing internal covariate shift (the change in layer input distributions during training).",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Section 1 & Section 2 (arXiv:1502.03167): Defines internal covariate shift as the change in the distribution of network activations due to parameter updates during training, and introduces the Batch Normalizing Transform (Section 3, Algorithm 1) to normalize layer inputs, attributing faster convergence and 4.82% top-5 ImageNet error (Section 4) to reducing internal covariate shift.",
+  "evidence_b": "Section 2 (Sections 2.1-2.2, Figure 1) & Section 3 (arXiv:1805.11604): Injecting time-varying non-zero-mean, non-unit-variance noise after BatchNorm layers disrupts distributional stability yet preserves BatchNorm's training speedup, and direct measurements show BatchNorm does not reduce internal covariate shift. Instead, Sections 3-4 (Theorems 4.1-4.2) show that BatchNorm smooths the optimization landscape by improving the Lipschitzness of the loss and its gradients.",
+  "explanation": "Ioffe and Szegedy (2015) argue that Batch Normalization speeds up deep network training because normalizing layer inputs reduces internal covariate shift. Santurkar et al. (2018) show experimentally that BatchNorm neither reduces internal covariate shift nor relies on stable activation distributions, proving instead that it works by smoothing the loss landscape and making gradients more predictive."
+}
