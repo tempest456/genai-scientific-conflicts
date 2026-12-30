@@ -1,0 +1,169 @@
+{
+  "pair_id": "dahal-pair3",
+  "run_name": "fixed_k5_joint",
+  "index_mode": "fixed",
+  "chunk_size": 1200,
+  "overlap": 200,
+  "top_k_per_paper": 5,
+  "query_mode": "joint",
+  "embed_model": "gemini-embedding-001",
+  "gen_model": "gemini-3.5-flash-lite",
+  "queries": {
+    "paper_a": "Compare the scientific disagreement, methods, datasets, measurements, and quantitative results between 'Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift' and 'How Does Batch Normalization Help Optimization?'.\nPaper A abstract: Training Deep Neural Networks is complicated by the fact that the distribution of each layer's inputs changes during training, as the parameters of the previous layers change. This slows down the training by requiring lower learning rates and careful parameter initialization, and makes it notoriously hard to train models with saturating nonlinearities. We refer to this phenomenon as internal covariate shift, and address the problem by normalizing layer inputs. Our method draws its strength from making normalization a part of the model architecture and performing the normalization for each training mini-batch. Batch Normalization allows us to use much higher learning rates and be less careful about initialization. It also acts as a regularizer, in some cases eliminating the need for Dropout. Applied to a state-of-the-art image classification model, Batch Normalization achieves the same accuracy with 14 times fewer training steps, and beats the original model by a significant margin. Using an ensemble of batch-normalized networks, we improve upon the best published result on ImageNet classification: reaching 4.9% top-5 validation error (and 4.8% test error), exceeding the accuracy of human raters.\nPaper B abstract: Batch Normalization (BatchNorm) is a widely adopted technique that enables faster and more stable training of deep neural networks (DNNs). Despite its pervasiveness, the exact reasons for BatchNorm's effectiveness are still poorly understood. The popular belief is that this effectiveness stems from controlling the change of the layers' input distributions during training to reduce the so-called 'internal covariate shift'. In this work, we demonstrate that such distributional stability of layer inputs has little to do with the success of BatchNorm. Instead, we uncover a more fundamental impact of BatchNorm on the training process: it makes the optimization landscape significantly smoother. This smoothness induces a more predictive and stable behavior of the gradients, allowing for faster training.",
+    "paper_b": "Compare the scientific disagreement, methods, datasets, measurements, and quantitative results between 'Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift' and 'How Does Batch Normalization Help Optimization?'.\nPaper A abstract: Training Deep Neural Networks is complicated by the fact that the distribution of each layer's inputs changes during training, as the parameters of the previous layers change. This slows down the training by requiring lower learning rates and careful parameter initialization, and makes it notoriously hard to train models with saturating nonlinearities. We refer to this phenomenon as internal covariate shift, and address the problem by normalizing layer inputs. Our method draws its strength from making normalization a part of the model architecture and performing the normalization for each training mini-batch. Batch Normalization allows us to use much higher learning rates and be less careful about initialization. It also acts as a regularizer, in some cases eliminating the need for Dropout. Applied to a state-of-the-art image classification model, Batch Normalization achieves the same accuracy with 14 times fewer training steps, and beats the original model by a significant margin. Using an ensemble of batch-normalized networks, we improve upon the best published result on ImageNet classification: reaching 4.9% top-5 validation error (and 4.8% test error), exceeding the accuracy of human raters.\nPaper B abstract: Batch Normalization (BatchNorm) is a widely adopted technique that enables faster and more stable training of deep neural networks (DNNs). Despite its pervasiveness, the exact reasons for BatchNorm's effectiveness are still poorly understood. The popular belief is that this effectiveness stems from controlling the change of the layers' input distributions during training to reduce the so-called 'internal covariate shift'. In this work, we demonstrate that such distributional stability of layer inputs has little to do with the success of BatchNorm. Instead, we uncover a more fundamental impact of BatchNorm on the training process: it makes the optimization landscape significantly smoother. This smoothness induces a more predictive and stable behavior of the gradients, allowing for faster training."
+  },
+  "retrieved_paper_a": [
+    {
+      "chunk_id": "A1",
+      "global_index": 236,
+      "score": 0.7994,
+      "paper": "A",
+      "section": "Abstract",
+      "page_start": 1,
+      "page_end": 1,
+      "page_label": "p. 1",
+      "elements": [],
+      "text": "arXiv:1502.03167v3 [cs.LG] 2 Mar 2015 Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift Sergey Ioffe Google Inc., sioffe@google.com Christian Szegedy Google Inc., szegedy@google.com Training Deep Neural Networks is complicated by the fact that the distribution of each layer\u2019s inputs changes during training, as the parameters of the previous layers change. This slows down the training by requiring lower learning rates and careful parameter initialization, and makes it notoriously hard to train models with saturating nonlinearities. We refer to this phenomenon as internal covariate shift, and address the problem by normalizing layer inputs. Our method draws its strength from making normalization a part of the model architecture and performing the normalization for each training mini-batch. Batch Normalization allows us to use much higher learning rates and be less careful about initialization. It also acts as a regularizer, in some cases eliminating the need for Dropout. Applied to a state-of-the-art image classi\ufb01cation model, Batch Normalization achieves the same accuracy with 14 times fewer training steps, and beats the original model by"
+    },
+    {
+      "chunk_id": "A2",
+      "global_index": 242,
+      "score": 0.795,
+      "paper": "A",
+      "section": "Introduction",
+      "page_start": 1,
+      "page_end": 7,
+      "page_label": "pp. 1-7",
+      "elements": [],
+      "text": "matically accelerates the training of deep neural nets. It accomplishes this via a normalization step that \ufb01xes the means and variances of layer inputs. Batch Normalization also has a bene\ufb01cial effect on the gradient \ufb02ow through the network, by reducing the dependence of gradients on the scale of the parameters or of their initial values. This allows us to use much higher learning rates without the risk of divergence. Furthermore, batch normalization regularizes the model and reduces the need for Dropout (Srivastava et al., 2014). Finally, Batch Normalization makes it possible to use saturating nonlinearities by preventing the network from getting stuck in the saturated modes. In Sec. 4.2, we apply Batch Normalization to the bestperforming ImageNet classi\ufb01cation network, and show that we can match its performance using only 7% of the training steps, and can further exceed its accuracy by a substantial margin. Using an ensemble of such networks trained with Batch Normalization, we achieve the top-5 error rate that improves upon the best known results on ImageNet classi\ufb01cation. 2 Towards Reducing Internal Covariate Shift We de\ufb01ne Internal Covariate Shift as the change in the"
+    },
+    {
+      "chunk_id": "A3",
+      "global_index": 272,
+      "score": 0.7934,
+      "paper": "A",
+      "section": "Conclusion",
+      "page_start": 7,
+      "page_end": 8,
+      "page_label": "pp. 7-8",
+      "elements": [],
+      "text": "eased training rates, and often do not require Dropout for regularization. Merely adding Batch Normalization to a state-of-theart image classi\ufb01cation model yields a substantial speedup in training. By further increasing the learning rates, removing Dropout, and applying other modi\ufb01cations afforded by Batch Normalization, we reach the previous state of the art with only a small fraction of training steps \u2013 and then beat the state of the art in single-network image classi\ufb01cation. Furthermore, by combining multiple models trained with Batch Normalization, we perform better than the best known system on ImageNet, by a signi\ufb01cant margin. Interestingly, our method bears similarity to the standardization layer of (G\u00a8ulc\u00b8ehre & Bengio, 2013), though the two methods stem from very different goals, and perform different tasks. The goal of Batch Normalization is to achieve a stable distribution of activation values throughout training, and in our experiments we apply it before the nonlinearity since that is where matching the \ufb01rst and second moments is more likely to result in a stable distribution. On the contrary, (G\u00a8ulc\u00b8ehre & Bengio, 2013) apply the standardization layer to the output of"
+    },
+    {
+      "chunk_id": "A4",
+      "global_index": 271,
+      "score": 0.7927,
+      "paper": "A",
+      "section": "Conclusion",
+      "page_start": 7,
+      "page_end": 8,
+      "page_label": "pp. 7-8",
+      "elements": [],
+      "text": "ages of the test set of the ImageNet as reported by the test server. plies to sub-networks and layers, and removing it from internal activations of the network may aid in training. Our proposed method draws its power from normalizing activations, and from incorporating this normalization in the network architecture itself. This ensures that the normalization is appropriately handled by any optimization method that is being used to train the network. To enable stochastic optimization methods commonly used in deep network training, we perform the normalization for each mini-batch, and backpropagate the gradients through the normalization parameters. Batch Normalization adds only two extra parameters per activation, and in doing so preserves the representation ability of the network. We presented an algorithm for constructing, training, and performing inference with batch-normalized networks. The resulting networks can be trained with saturating nonlinearities, are more tolerant to increased training rates, and often do not require Dropout for regularization. Merely adding Batch Normalization to a state-of-theart image classi\ufb01cation model yields a substantial speedup in training. By"
+    },
+    {
+      "chunk_id": "A5",
+      "global_index": 237,
+      "score": 0.7893,
+      "paper": "A",
+      "section": "Introduction",
+      "page_start": 1,
+      "page_end": 7,
+      "page_label": "pp. 1-7",
+      "elements": [],
+      "text": "nating the need for Dropout. Applied to a state-of-the-art image classi\ufb01cation model, Batch Normalization achieves the same accuracy with 14 times fewer training steps, and beats the original model by a signi\ufb01cant margin. Using an ensemble of batchnormalized networks, we improve upon the best published result on ImageNet classi\ufb01cation: reaching 4.9% top-5 validation error (and 4.8% test error), exceeding the accuracy of human raters. 1 Deep learning has dramatically advanced the state of the art in vision, speech, and many other areas. Stochastic gradient descent (SGD) has proved to be an effective way of training deep networks, and SGD variants such as momentum (Sutskever et al., 2013) and Adagrad (Duchi et al., 2011) have been used to achieve state of the art performance. SGD optimizes the parameters \u0398 of the network, so as to minimize the loss \u0398 = arg min \u0398 1 N N X i=1 \u2113(xi, \u0398) where x1...N is the training data set. With SGD, the training proceeds in steps, and at each step we consider a minibatch x1...m of size m. The mini-batch is used to approximate the gradient of the loss function with respect to the parameters, by computing 1 m \u2202\u2113(xi, \u0398) \u2202\u0398 . Using mini-batches of"
+    }
+  ],
+  "retrieved_paper_b": [
+    {
+      "chunk_id": "B1",
+      "global_index": 280,
+      "score": 0.8112,
+      "paper": "B",
+      "section": "Introduction",
+      "page_start": 1,
+      "page_end": 9,
+      "page_label": "pp. 1-9",
+      "elements": [],
+      "text": "ion lead to somewhat startling discoveries. \u2217Equal contribution. 32nd Conference on Neural Information Processing Systems (NeurIPS 2018), Montr\u00e9al, Canada. arXiv:1805.11604v5 [stat.ML] 15 Apr 2019 Our Contributions. Our point of start is demonstrating that there does not seem to be any link between the performance gain of BatchNorm and the reduction of internal covariate shift. Or that this link is tenuous, at best. In fact, we \ufb01nd that in a certain sense BatchNorm might not even be reducing internal covariate shift. We then turn our attention to identifying the roots of BatchNorm\u2019s success. Speci\ufb01cally, we demonstrate that BatchNorm impacts network training in a fundamental way: it makes the landscape of the corresponding optimization problem signi\ufb01cantly more smooth. This ensures, in particular, that the gradients are more predictive and thus allows for use of larger range of learning rates and faster network convergence. We provide an empirical demonstration of these \ufb01ndings as well as their theoretical justi\ufb01cation. We prove that, under natural conditions, the Lipschitzness of both the loss and the gradients (also known as \u03b2-smoothness [21]) are improved in models with"
+    },
+    {
+      "chunk_id": "B2",
+      "global_index": 311,
+      "score": 0.8057,
+      "paper": "B",
+      "section": "Conclusions",
+      "page_start": 9,
+      "page_end": 9,
+      "page_label": "p. 9",
+      "elements": [],
+      "text": "not a good predictor of training performance. Also, we show that, from an optimization viewpoint, BatchNorm might not be even reducing that shift. Instead, we identify a key effect that BatchNorm has on the training process: it reparametrizes the underlying optimization problem to make it more stable (in the sense of loss Lipschitzness) and smooth (in the sense of \u201ceffective\u201d \u03b2-smoothness of the loss). This implies that the gradients used in training are more predictive and well-behaved, which enables faster and more effective optimization. This phenomena also explains and subsumes some of the other previously observed bene\ufb01ts of BatchNorm, such as robustness to hyperparameter setting and avoiding gradient explosion/vanishing. We also show that this smoothing effect is not unique to BatchNorm. In fact, several other natural normalization strategies have similar impact and result in a comparable performance gain. We believe that these \ufb01ndings not only challenge the conventional wisdom about BatchNorm but also bring us closer to a better understanding of this technique. We also view these results as an opportunity to encourage the community to pursue a more systematic investigation"
+    },
+    {
+      "chunk_id": "B3",
+      "global_index": 277,
+      "score": 0.8034,
+      "paper": "B",
+      "section": "Abstract",
+      "page_start": 1,
+      "page_end": 1,
+      "page_label": "p. 1",
+      "elements": [],
+      "text": "How Does Batch Normalization Help Optimization? Shibani Santurkar\u2217 MIT shibani@mit.edu Dimitris Tsipras\u2217 MIT tsipras@mit.edu Andrew Ilyas\u2217 MIT ailyas@mit.edu Aleksander M \u02dbadry MIT madry@mit.edu Batch Normalization (BatchNorm) is a widely adopted technique that enables faster and more stable training of deep neural networks (DNNs). Despite its pervasiveness, the exact reasons for BatchNorm\u2019s effectiveness are still poorly understood. The popular belief is that this effectiveness stems from controlling the change of the layers\u2019 input distributions during training to reduce the so-called \u201cinternal covariate shift\u201d. In this work, we demonstrate that such distributional stability of layer inputs has little to do with the success of BatchNorm. Instead, we uncover a more fundamental impact of BatchNorm on the training process: it makes the optimization landscape signi\ufb01cantly smoother. This smoothness induces a more predictive and stable behavior of the gradients, allowing for faster training. 1 Over the last decade, deep learning has made impressive progress on a variety of notoriously dif\ufb01cult tasks in computer vision [16, 7], speech recognition [5], machine translation [29], and"
+    },
+    {
+      "chunk_id": "B4",
+      "global_index": 283,
+      "score": 0.8011,
+      "paper": "B",
+      "section": "Introduction",
+      "page_start": 1,
+      "page_end": 9,
+      "page_label": "pp. 1-9",
+      "elements": [
+        "Figure 1"
+      ],
+      "text": "vations for the development of BatchNorm was the reduction of so-called internal covariate shift (ICS). This reduction has been widely viewed as the root of BatchNorm\u2019s success. Ioffe and Szegedy [10] describe ICS as the phenomenon wherein the distribution of inputs to a layer in the network changes due to an update of parameters of the previous layers. This change leads to a constant shift of the underlying training problem and is thus believed to have detrimental effect on the training process. 0 5k 10k 15k Steps 50 100 Training Accuracy (%) Standard, LR=0.1 Standard + BatchNorm, LR=0.1 Standard, LR=0.5 Standard + BatchNorm, LR=0.5 0 5k 10k 15k Steps 50 100 Test Accuracy (%) Standard, LR=0.1 Standard + BatchNorm, LR=0.1 Standard, LR=0.5 Standard + BatchNorm, LR=0.5 Layer #3 Standard (LR=0.1) Standard + BatchNorm (LR=0.1) Layer #11 Figure 1: Comparison of (a) training (optimization) and (b) test (generalization) performance of a standard VGG network trained on CIFAR-10 with and without BatchNorm (details in Appendix A). There is a consistent gain in training speed in models with BatchNorm layers. (c) Even though the gap between the performance of the BatchNorm and non-BatchNorm"
+    },
+    {
+      "chunk_id": "B5",
+      "global_index": 281,
+      "score": 0.7995,
+      "paper": "B",
+      "section": "Introduction",
+      "page_start": 1,
+      "page_end": 9,
+      "page_label": "pp. 1-9",
+      "elements": [],
+      "text": "s as well as their theoretical justi\ufb01cation. We prove that, under natural conditions, the Lipschitzness of both the loss and the gradients (also known as \u03b2-smoothness [21]) are improved in models with BatchNorm. Finally, we \ufb01nd that this smoothening effect is not uniquely tied to BatchNorm. A number of other natural normalization techniques have a similar (and, sometime, even stronger) effect. In particular, they all offer similar improvements in the training performance. We believe that understanding the roots of such a fundamental techniques as BatchNorm will let us have a signi\ufb01cantly better grasp of the underlying complexities of neural network training and, in turn, will inform further algorithmic progress in this context. Our paper is organized as follows. In Section 2, we explore the connections between BatchNorm, optimization, and internal covariate shift. Then, in Section 3, we demonstrate and analyze the exact roots of BatchNorm\u2019s success in deep neural network training. We present our theoretical analysis in Section 4. We discuss further related work in Section 5 and conclude in Section 6. 2 Batch normalization and internal covariate shift Batch normalization"
+    }
+  ],
+  "prediction": {
+    "conflicting_claim": "Paper A claims that Batch Normalization improves training performance by reducing internal covariate shift, whereas Paper B claims there is no link between Batch Normalization's performance gains and internal covariate shift, and that its success actually stems from smoothing the optimization landscape.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A originally proposed that Batch Normalization accelerates deep network training by reducing internal covariate shift, which refers to the change in the distribution of each layer's inputs during training [Paper A, Section: Abstract, p. 1]. In contrast, Paper B demonstrates that there does not appear to be any link between the performance gains of Batch Normalization and the reduction of internal covariate shift [Paper B, Section: Introduction, pp. 1-9]. Paper B instead concludes that Batch Normalization succeeds because it makes the optimization landscape significantly smoother [Paper B, Section: Abstract, p. 1].",
+    "used_chunks": [
+      {
+        "chunk_id": "A1",
+        "paper": "A",
+        "citation_tag": "[Paper A, Section: Abstract, p. 1]",
+        "supporting_quote": "Training Deep Neural Networks is complicated by the fact that the distribution of each layer\u2019s inputs changes during training... We refer to this phenomenon as internal covariate shift, and address the problem by normalizing layer inputs.",
+        "claim_supported": "Paper A's claim that Batch Normalization addresses internal covariate shift."
+      },
+      {
+        "chunk_id": "B1",
+        "paper": "B",
+        "citation_tag": "[Paper B, Section: Introduction, pp. 1-9]",
+        "supporting_quote": "Our point of start is demonstrating that there does not seem to be any link between the performance gain of BatchNorm and the reduction of internal covariate shift.",
+        "claim_supported": "Paper B's claim that performance gains are not linked to internal covariate shift."
+      },
+      {
+        "chunk_id": "B3",
+        "paper": "B",
+        "citation_tag": "[Paper B, Section: Abstract, p. 1]",
+        "supporting_quote": "Instead, we uncover a more fundamental impact of BatchNorm on the training process: it makes the optimization landscape significantly smoother.",
+        "claim_supported": "Paper B's alternative mechanism that Batch Normalization makes the optimization landscape smoother."
+      }
+    ]
+  }
+}

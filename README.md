@@ -20,3 +20,43 @@ Author: **Sandesh Dahal**
 ├── evaluate.py                 # Compares generated predictions against gold labels
 ├── requirements.txt            # Python dependencies
 └── README.md
+
+---
+
+## Assignment 2: Grounding Conflict Detection with RAG
+
+Assignment 2 extends the same three paper pairs (`pair1.json`–`pair3.json`) and repository with a full-text Retrieval-Augmented Generation (RAG) pipeline and citation verification.
+
+### RAG Setup
+
+| Component | Configuration |
+| :--- | :--- |
+| **Parser** | PyMuPDF (`pymupdf`), page-by-page text extraction with regex section/page-span tracking (`References`/`Bibliography` excluded) |
+| **Chunking** | Baseline `fixed` sliding window (`1200` chars, `200`-char overlap) → **314 chunks** across 6 PDFs |
+| **Embedding Model** | `gemini-embedding-001` (3,072-dim, L2-normalized; `RETRIEVAL_DOCUMENT` / `RETRIEVAL_QUERY`) |
+| **Vector Store** | FAISS `IndexFlatIP` (exact cosine similarity on normalized vectors) |
+| **Retrieval** | Top-`k = 5` chunks per paper (**10 chunks per pair**) |
+| **Generation Model** | `gemini-3.5-flash-lite` (`temperature=0.2`, Pydantic structured JSON schema adapted from Assignment 1's `strategy_3_structured_evidence`) |
+
+### Directory Structure (Assignment 2)
+
+- `papers/` *(gitignored)* — downloaded full PDFs named `Pair1A.pdf`–`Pair3B.pdf`:
+  - `Pair1A.pdf`: Reinhart & Rogoff (2010), NBER WP 15639
+  - `Pair1B.pdf`: Herndon, Ash, & Pollin (2013/2014), PERI WP 322
+  - `Pair2A.pdf`: van Dokkum et al. (2018), arXiv:1803.10237
+  - `Pair2B.pdf`: Trujillo et al. (2019), arXiv:1806.10141
+  - `Pair3A.pdf`: Ioffe & Szegedy (2015), arXiv:1502.03167
+  - `Pair3B.pdf`: Santurkar et al. (2018), arXiv:1805.11604
+- `assignment2/ingest_and_index.py` — parses, chunks, embeds, and writes FAISS index + metadata to `assignment2/index/` *(gitignored)*
+- `assignment2/run_rag.py` — retrieves top-`k` passages per paper and generates cited JSON predictions (supports `--query-mode joint` and `--query-mode separate`)
+- `assignment2/evaluate_rag.py` — compares Assignment 2 runs against `outputs/strategy_3_structured_evidence`, auto-checks verbatim quotes, and prints source chunks for manual citation auditing
+- `assignment2/outputs/fixed_k5_joint/` — baseline RAG outputs (joint abstract query)
+- `assignment2/outputs/fixed_k5_separate/` — Part 3 improved RAG outputs (separate per-paper queries)
+
+### Reproducing Assignment 2
+
+> **Immediate inspection (no API key needed):** Saved retrieved chunks, predictions, and citations are committed under `assignment2/outputs/`. Run `evaluate_rag.py` directly without setting an API key.
+
+1. Install the updated dependencies in your virtual environment (with `GEMINI_API_KEY` set in `.env`):
+   ```bash
+   pip install -r requirements.txt

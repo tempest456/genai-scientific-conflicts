@@ -1,0 +1,178 @@
+{
+  "pair_id": "dahal-pair2",
+  "run_name": "fixed_k5_joint",
+  "index_mode": "fixed",
+  "chunk_size": 1200,
+  "overlap": 200,
+  "top_k_per_paper": 5,
+  "query_mode": "joint",
+  "embed_model": "gemini-embedding-001",
+  "gen_model": "gemini-3.5-flash-lite",
+  "queries": {
+    "paper_a": "Compare the scientific disagreement, methods, datasets, measurements, and quantitative results between 'A galaxy lacking dark matter' and 'A distance of 13 Mpc resolves the claimed anomalies of the galaxy lacking dark matter'.\nPaper A abstract: Studies of galaxy surveys in the context of the cold dark matter paradigm have shown that the mass of the dark matter halo and the total stellar mass are coupled through a function that varies smoothly with mass. Their average ratio M_halo/M_stars has a minimum of about 30 for galaxies with stellar masses near that of the Milky Way (approximately 5 \u00d7 10^10 solar masses) and increases both towards lower masses and towards higher masses. The scatter in this relation is not well known; it is generally thought to be less than a factor of two for massive galaxies but much larger for dwarf galaxies. Here we report the radial velocities of ten luminous globular-cluster-like objects in the ultra-diffuse galaxy NGC 1052\u2013DF2, which has a stellar mass of approximately 2 \u00d7 10^8 solar masses. We infer that its velocity dispersion is less than 10.5 kilometres per second with 90 per cent confidence, and we determine from this that its total mass within a radius of 7.6 kiloparsecs is less than 3.4 \u00d7 10^8 solar masses. This implies that the ratio M_halo/M_stars is of order unity (and consistent with zero), a factor of at least 400 lower than expected. NGC 1052\u2013DF2 demonstrates that dark matter is not always coupled with baryonic matter on galactic scales.\nPaper B abstract: The claimed detection of a diffuse galaxy lacking dark matter represents a possible challenge to our understanding of the properties of these galaxies and galaxy formation in general. The galaxy, already identified in photographic plates taken in the summer of 1976 at the UK 48-in Schmidt telescope, presents normal distance-independent properties (e.g. colour, velocity dispersion of its globular clusters). However, distance-dependent quantities are at odds with those of other similar galaxies, namely the luminosity function and sizes of its globular clusters, mass-to-light ratio and dark matter content. Here we carry out a careful analysis of all extant data and show that they consistently indicate a much shorter distance (13 Mpc) than previously indicated (20 Mpc). With this revised distance, the galaxy appears to be a rather ordinary low surface brightness galaxy (R_e = 1.4 \u00b1 0.1 kpc; M_* = (6.0 \u00b1 3.6) \u00d7 10^7 M_\u2299) with plenty of room for dark matter (the fraction of dark matter inside the half mass radius is > 75% and M_halo/M_* > 20) corresponding to a minimum halo mass > 10^9 M_\u2299. At 13 Mpc, the luminosity and structural properties of the globular clusters around the object are the same as those found in other galaxies.",
+    "paper_b": "Compare the scientific disagreement, methods, datasets, measurements, and quantitative results between 'A galaxy lacking dark matter' and 'A distance of 13 Mpc resolves the claimed anomalies of the galaxy lacking dark matter'.\nPaper A abstract: Studies of galaxy surveys in the context of the cold dark matter paradigm have shown that the mass of the dark matter halo and the total stellar mass are coupled through a function that varies smoothly with mass. Their average ratio M_halo/M_stars has a minimum of about 30 for galaxies with stellar masses near that of the Milky Way (approximately 5 \u00d7 10^10 solar masses) and increases both towards lower masses and towards higher masses. The scatter in this relation is not well known; it is generally thought to be less than a factor of two for massive galaxies but much larger for dwarf galaxies. Here we report the radial velocities of ten luminous globular-cluster-like objects in the ultra-diffuse galaxy NGC 1052\u2013DF2, which has a stellar mass of approximately 2 \u00d7 10^8 solar masses. We infer that its velocity dispersion is less than 10.5 kilometres per second with 90 per cent confidence, and we determine from this that its total mass within a radius of 7.6 kiloparsecs is less than 3.4 \u00d7 10^8 solar masses. This implies that the ratio M_halo/M_stars is of order unity (and consistent with zero), a factor of at least 400 lower than expected. NGC 1052\u2013DF2 demonstrates that dark matter is not always coupled with baryonic matter on galactic scales.\nPaper B abstract: The claimed detection of a diffuse galaxy lacking dark matter represents a possible challenge to our understanding of the properties of these galaxies and galaxy formation in general. The galaxy, already identified in photographic plates taken in the summer of 1976 at the UK 48-in Schmidt telescope, presents normal distance-independent properties (e.g. colour, velocity dispersion of its globular clusters). However, distance-dependent quantities are at odds with those of other similar galaxies, namely the luminosity function and sizes of its globular clusters, mass-to-light ratio and dark matter content. Here we carry out a careful analysis of all extant data and show that they consistently indicate a much shorter distance (13 Mpc) than previously indicated (20 Mpc). With this revised distance, the galaxy appears to be a rather ordinary low surface brightness galaxy (R_e = 1.4 \u00b1 0.1 kpc; M_* = (6.0 \u00b1 3.6) \u00d7 10^7 M_\u2299) with plenty of room for dark matter (the fraction of dark matter inside the half mass radius is > 75% and M_halo/M_* > 20) corresponding to a minimum halo mass > 10^9 M_\u2299. At 13 Mpc, the luminosity and structural properties of the globular clusters around the object are the same as those found in other galaxies."
+  },
+  "retrieved_paper_a": [
+    {
+      "chunk_id": "A1",
+      "global_index": 67,
+      "score": 0.8101,
+      "paper": "A",
+      "section": "Title / Front Matter",
+      "page_start": 1,
+      "page_end": 5,
+      "page_label": "pp. 1-5",
+      "elements": [],
+      "text": "Mstars has a minimum of about 30 for galaxies with stellar masses near that of the Milky Way (approximately 5 \u00d7 1010 solar masses) and increases both towards lower masses and towards higher masses.1,2 The scatter in this relation is not well known; it is generally thought to be less than a factor of two for massive galaxies but much larger for dwarf galaxies.3,4 Here we report the radial velocities of ten luminous globular-cluster-like objects in the ultra-diffuse galaxy5 NGC1052\u2013DF2, which has a stellar mass of approximately 2 \u00d7 108 solar masses. We infer that its velocity dispersion is less than 10.5 kilometres per second with 90 per cent con\ufb01dence, and we determine from this that its total mass within a radius of 7.6 kiloparsecs is less than 3.4 \u00d7 108 solar masses. This implies that the ratio Mhalo/Mstars is of order unity (and consistent with zero), a factor of at least 400 lower than expected.2 NGC1052\u2013 DF2 demonstrates that dark matter is not always coupled with baryonic matter on galactic scales. NGC1052\u2013DF2 was identi\ufb01ed with the Dragon\ufb02y Telephoto Array6 in deep, wide-\ufb01eld imaging observations of the NGC 1052 group. The galaxy is not a new discovery; it was cataloged"
+    },
+    {
+      "chunk_id": "A2",
+      "global_index": 79,
+      "score": 0.8029,
+      "paper": "A",
+      "section": "Title / Front Matter",
+      "page_start": 1,
+      "page_end": 5,
+      "page_label": "pp. 1-5",
+      "elements": [],
+      "text": "surements yet \u2013 and the fact that other UDGs have anomalously high dark matter fractions12,18 demonstrates that such data are needed to interpret these galaxies. Regardless of the formation history of NGC1052\u2013DF2, its existence has implications for the dark matter paradigm. Our results demonstrate that dark matter is separable from galaxies, which is (under certain circumstances) expected if it is bound to baryons through nothing but gravity. The \u201cbullet cluster\u201d demonstrates that dark matter does not always trace the bulk of the baryonic mass,26 which in clusters is in the form of gas. NGC1052\u2013DF2 enables us to make the complementary point that dark matter does not always coincide with galaxies either: it is a distinct \u201csubstance\u201d that may or may not be present in a galaxy. Furthermore, and paradoxically, the existence of NGC1052\u2013DF2 may falsify alternatives to dark matter. In theories such as MOND27 and the recently proposed emergent gravity paradigm28 a \u201cdark matter\u201d signature should always be detected, as it is an unavoidable consequence of the presence of ordinary matter. In fact, it had been argued previously29 that the apparent absence of galaxies such as NGC1052\u2013DF2"
+    },
+    {
+      "chunk_id": "A3",
+      "global_index": 81,
+      "score": 0.7975,
+      "paper": "A",
+      "section": "Title / Front Matter",
+      "page_start": 1,
+      "page_end": 5,
+      "page_label": "pp. 1-5",
+      "elements": [],
+      "text": "of the globular cluster system.16 The dynamical mass of NGC1052\u2013 DF2 is consistent with the stellar mass, and leaves little room for a dark matter halo. Panel b shows the upper limit on the halo mass, and compares this to the expected dark matter mass from studies that model the halo mass function and the evolution of galaxies.2,17 Grey solid symbols are nearby dwarf galaxies with rotation curves extending to at least two disk scale lengths.4 Open squares are three cluster UDGs with measured kinematics: VCC 1287,18 Dragon\ufb02y 44,12 and DFX1.12 NGC1052\u2013DF2 falls a factor of \u2273400 below the canonical relations. \ufb01cation of the standard cosmological model, and evidence for modi\ufb01ed gravity. For a MOND acceleration scale of a0 = 3.7 \u00d7 103 km2 s\u22122 kpc\u22121 the expected30 velocity dispersion of NGC1052\u2013DF2 is \u03c3M \u2248(0.05 GMstarsa0)1/4 \u2248 20 km s\u22121, a factor of two higher than the 90 % upper limit on the observed dispersion. Imaging. In this paper we use imaging from the Dragon\ufb02y Telephoto Array, the Sloan Digital Sky Survey, the MMT, the Gemini North telescope, and the Hubble Space Telescope. Dragon\ufb02y: The Dragon\ufb02y Telephoto Array6 data were obtained in the context of the Dragon\ufb02y Nearby Galaxy"
+    },
+    {
+      "chunk_id": "A4",
+      "global_index": 97,
+      "score": 0.7958,
+      "paper": "A",
+      "section": "METHODS",
+      "page_start": 5,
+      "page_end": 12,
+      "page_label": "pp. 5-12",
+      "elements": [
+        "Extended Data Figure 3a"
+      ],
+      "text": "inosity function can be approximated by a Gaussian with a well-de\ufb01ned peak45 at MV \u2248\u22127.5. If the compact objects are typical globular clusters, the implied distance is DGC \u22488 Mpc. This is an important possibility, as the main conclusions of the paper would be weakened considerably if the galaxy is so close to us. For this distance the stellar mass estimate is an order of magnitude lower: Mstars \u22483 \u00d7 107 M\u2299. The four Local Group galaxies that have a stellar mass within a factor of two of this value (Fornax, Andromeda II, Andromeda VII, and UGC 4879) have a mean dispersion of \u27e8\u03c3e\ufb00\u27e9= 11.7 \u00b1 0.5 km s\u22121, only slightly higher than the upper limit to the dispersion of NGC1052\u2013DF2. The peculiar velocity of the galaxy would be \u223c1200 km s\u22121; this is of course extreme, but it is dif\ufb01- cult to argue that it is less likely than having a highly peculiar globular cluster population and a lack of dark matter. Fortunately, we have independent information to verify the distance, namely the appearance of NGC1052\u2013DF2 in the HST images. In Extended Data Figure 3a we show the central 33\u2032\u2032 \u00d7 33\u2032\u2032 of the galaxy in the HST I814 band. A smooth model of the galaxy, obtained by median \ufb01ltering the image, was"
+    },
+    {
+      "chunk_id": "A5",
+      "global_index": 66,
+      "score": 0.7905,
+      "paper": "A",
+      "section": "Title / Front Matter",
+      "page_start": 1,
+      "page_end": 5,
+      "page_label": "pp. 1-5",
+      "elements": [],
+      "text": "A galaxy lacking dark matter Pieter van Dokkum1, Shany Danieli1, Yotam Cohen1, Allison Merritt1,2, Aaron J. Romanowsky3,4, Roberto Abraham5, Jean Brodie4, Charlie Conroy6, Deborah Lokhorst5, Lamiya Mowla1, Ewan O\u2019Sullivan6, Jielai Zhang5 1Astronomy Department, Yale University, New Haven, CT 06511, USA 2Max-Planck-Institut f\u00a8ur Astronomie, K\u00a8onigstuhl 17, D-69117 Heidelberg, Germany 3Department of Physics and Astronomy, San Jos\u00b4e State University, San Jose, CA 95192, USA 4University of California Observatories, 1156 High Street, Santa Cruz, CA 95064, USA 5Department of Astronomy & Astrophysics, University of Toronto, 50 St. George Street, Toronto, ON M5S 3H4, Canada 6Harvard-Smithsonian Center for Astrophysics, 60 Garden Street, Cambridge, MA, USA Studies of galaxy surveys in the context of the cold dark matter paradigm have shown that the mass of the dark matter halo and the total stellar mass are coupled through a function that varies smoothly with mass. Their average ratio Mhalo/Mstars has a minimum of about 30 for galaxies with stellar masses near that of the Milky Way (approximately 5 \u00d7 1010 solar masses) and increases both towards lower masses and towards higher masses.1,2"
+    }
+  ],
+  "retrieved_paper_b": [
+    {
+      "chunk_id": "B1",
+      "global_index": 122,
+      "score": 0.8223,
+      "paper": "B",
+      "section": "ABSTRACT",
+      "page_start": 1,
+      "page_end": 1,
+      "page_label": "p. 1",
+      "elements": [],
+      "text": "rto Frias, s/n, P-4200-465, Oporto, Portugal 6School of Physics, University of New South Wales, Sydney, NSW 2052, Australia 7LERMA, CNRS, PSL, Observatoire de Paris, 61 Avenue de l\u2019Observatoire, 75014 Paris, France Accepted XXX. Received YYY; in original form ZZZ The claimed detection of a di\ufb00use galaxy lacking dark matter represents a possible challenge to our understanding of the properties of these galaxies and galaxy formation in general. The galaxy, already identi\ufb01ed in photographic plates taken in the summer of 1976 at the UK 48-in Schmidt telescope, presents normal distance-independent properties (e.g. colour, velocity dispersion of its globular clusters). However, distancedependent quantities are at odds with those of other similar galaxies, namely the luminosity function and sizes of its globular clusters, mass-to-light ratio and dark matter content. Here we carry out a careful analysis of all extant data and show that they consistently indicate a much shorter distance (13 Mpc) than previously indicated (20 Mpc). With this revised distance, the galaxy appears to be a rather ordinary low surface brightness galaxy (Re=1.4\u00b10.1 kpc; M\u22c6=6.0\u00b13.6\u00d7107 M\u2299) with plenty of room for"
+    },
+    {
+      "chunk_id": "B2",
+      "global_index": 123,
+      "score": 0.8191,
+      "paper": "B",
+      "section": "INTRODUCTION",
+      "page_start": 1,
+      "page_end": 2,
+      "page_label": "pp. 1-2",
+      "elements": [],
+      "text": "pc) than previously indicated (20 Mpc). With this revised distance, the galaxy appears to be a rather ordinary low surface brightness galaxy (Re=1.4\u00b10.1 kpc; M\u22c6=6.0\u00b13.6\u00d7107 M\u2299) with plenty of room for dark matter (the fraction of dark matter inside the half mass radius is >75% and Mhalo/M\u22c6>20) corresponding to a minimum halo mass >109 M\u2299. At 13 Mpc, the luminosity and structural properties of the globular clusters around the object are the same as those found in other galaxies. Key words: galaxies: evolution \u2014 galaxies: structure \u2014 galaxies: kinematics and dynamics \u2013 galaxies: formation 1 van Dokkum et al. (2018a) claim the detection of a galaxy lacking dark matter \u201dconsistent with zero\u201d dark matter content. If con\ufb01rmed, this could be one of the most impor- \u22c6E-mail: trujillo@iac.es \u2020 All the authors of this work have contributed in a similar and very signi\ufb01cant way. For this reason, with the exception of the \ufb01rst author (who has led and coordinated this global e\ufb00ort), the remaining list of authors has been ordered alphabetically. tant discoveries in Extragalactic Astrophysics in decades. The galaxy (popularised as NGC1052-DF21) is an ex- 1 This galaxy was already catalogued before"
+    },
+    {
+      "chunk_id": "B3",
+      "global_index": 121,
+      "score": 0.813,
+      "paper": "B",
+      "section": "Title / Front Matter",
+      "page_start": 1,
+      "page_end": 1,
+      "page_label": "p. 1",
+      "elements": [],
+      "text": "MNRAS 000, 1\u201331 (2015) Preprint 19 March 2019 Compiled using MNRAS LATEX style \ufb01le v3.0 A distance of 13 Mpc resolves the claimed anomalies of the galaxy lacking dark matter Ignacio Trujillo,1,2\u22c6\u2020 Michael A. Beasley,1,2 Alejandro Borla\ufb00,1,2 Eleazar R. Carrasco,3 Arianna Di Cintio,1,2 Mercedes Filho,4,5 Matteo Monelli,1,2 Mireia Montes,6 Javier Rom\u00b4an,1,2 Tom\u00b4as Ruiz-Lara,1,2 Jorge S\u00b4anchez Almeida,1,2 David Valls-Gabaud,7 and Alexandre Vazdekis1,2 1Instituto de Astrof\u00b4\u0131sica de Canarias (IAC), La Laguna, 38205, Spain 2Departamento de Astrof\u00b4\u0131sica, Universidad de La Laguna (ULL), E-38200, La Laguna, Spain 3Gemini Observatory/AURA, Southern Operations Center, Casilla 603, La Serena, Chile 4Center for Astrophysics and Gravitation - CENTRA/SIM, Departamento de F\u00b4\u0131sica, Instituto Superior T\u00b4ecnico, Universidade de Lisboa, Av. Rovisco Pais 1, P-1049-001 Lisbon, Portugal 5Departamento de Engenharia F\u00b4\u0131sica, Universidade do Porto, Faculdade de Engenharia, Universidade do Porto, Rua Dr. Roberto Frias, s/n, P-4200-465, Oporto, Portugal 6School of Physics, University of New South Wales, Sydney, NSW 2052, Australia 7LERMA, CNRS, PSL, Observatoire de Paris, 61 Avenue de l\u2019Observatoire, 75014"
+    },
+    {
+      "chunk_id": "B4",
+      "global_index": 219,
+      "score": 0.7842,
+      "paper": "B",
+      "section": "9. Left panel: SExtractor AUTO magnitudes (cor-",
+      "page_start": 12,
+      "page_end": 25,
+      "page_label": "pp. 12-25",
+      "elements": [
+        "Figure 27"
+      ],
+      "text": "its inferred dark matter mass is clearly much larger than that obtained in van Dokkum et al. (2018a), making this galaxy a DM dominated object. [KKS2000]04 is not the only example of galaxy showing a lower than expected halo mass: IC1613, highlighted in the plot, is an example of galaxy with a similar DM content, as already noted in Oman et al. (2016) (see, however, Brook & Di Cintio (2015) for a larger estimation of the total mass of IC1613, assuming an underlying cored pro\ufb01le). While IC1613\u2019s rotation curve seems di\ufb03cult to reconcile within \u039bCDM expectations, a possible explanation could be that the inclination errors have been underestimated or even that the inclination itself has been incorrectly measured (see e.g. Read et MNRAS 000, 1\u201331 (2015) The distance to the galaxy \u201dlacking\u201d dark matter 25 Figure 27. The dynamical mass of [KKS2000]04 vs. distance from the galaxy center. Each dark circle corresponds to measurements of the dynamical mass at di\ufb00erent radial distances, between the e\ufb00ective radius and the radius of the outer-most GC (\u223c5 kpc). The data-points are correlated as indicated by the connecting dashed line. Vertical lines indicate the 10th and 90th percentile in"
+    },
+    {
+      "chunk_id": "B5",
+      "global_index": 127,
+      "score": 0.784,
+      "paper": "B",
+      "section": "INTRODUCTION",
+      "page_start": 1,
+      "page_end": 2,
+      "page_label": "pp. 1-2",
+      "elements": [],
+      "text": "being a \u201dbaryonic galaxy\u201d), but also a highly unusual population of globular clusters (some of them having absolute magnitudes similar to \u03c9 Centauri). Both the absence of dark matter and the anomalous bright population of compact sources around [KKS2000]04 fully rely on the assumption that the galaxy is at a distance of 20 Mpc. In fact, if the galaxy were located much closer to us, for instance a factor of two closer (as motivated by the apparent magnitudes of the compact sources around the galaxy) then its stellar mass would go down signi\ufb01cantly (a fact already mentioned by van Dokkum et al. 2018a). A closer distance would make the properties of [KKS2000]04 perfectly ordinary. The question, then, is how accurate the adopted galaxy distance is? van Dokkum et al. (2018a) use the surface brightness \ufb02uctuation (SBF) technique to infer a distance of 19.0\u00b11.7 Mpc to the galaxy. In addition, the heliocentric velocity of the system (cz=1803\u00b12 km s\u22121) is also used as another argument to favor a large distance for this object. However, the validity of the SBF technique in the case of [KKS2000]04 should be taken with caution, since van 2 The plates were taken mostly during the summer of"
+    }
+  ],
+  "prediction": {
+    "conflicting_claim": "Paper A claims that the ultra-diffuse galaxy NGC1052-DF2 lacks dark matter based on a distance estimate of 20 Mpc, whereas Paper B argues that a revised distance of 13 Mpc resolves these anomalies and reveals a normal galaxy with abundant dark matter.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A claims the detection of an ultra-diffuse galaxy lacking dark matter by inferring a distance of approximately 20 Mpc [Paper A, Chunk A1, pp. 1-5]. In contrast, Paper B performs an analysis of extant data indicating a much shorter distance of 13 Mpc [Paper B, Chunk B1, p. 1]. With this revised distance measurement, Paper B demonstrates that the galaxy has plenty of room for dark matter and ordinary structural properties [Paper B, Chunk B2, pp. 1-2]. Therefore, the disagreement stems from differing distance measurements and their methodological impacts on the estimated mass and dark matter fraction [Paper B, Chunk B5, pp. 1-2].",
+    "used_chunks": [
+      {
+        "chunk_id": "A1",
+        "paper": "A",
+        "citation_tag": "[Paper A, Chunk A1, pp. 1-5]",
+        "supporting_quote": "Here we report the radial velocities of ten luminous globular-cluster-like objects in the ultra-diffuse galaxy NGC1052\u2013DF2... This implies that the ratio Mhalo/Mstars is of order unity (and consistent with zero)",
+        "claim_supported": "Paper A claims the discovery of a galaxy lacking dark matter."
+      },
+      {
+        "chunk_id": "B1",
+        "paper": "B",
+        "citation_tag": "[Paper B, Chunk B1, p. 1]",
+        "supporting_quote": "Here we carry out a careful analysis of all extant data and show that they consistently indicate a much shorter distance (13 Mpc) than previously indicated (20 Mpc).",
+        "claim_supported": "Paper B shows a much shorter distance of 13 Mpc."
+      },
+      {
+        "chunk_id": "B2",
+        "paper": "B",
+        "citation_tag": "[Paper B, Chunk B2, pp. 1-2]",
+        "supporting_quote": "With this revised distance, the galaxy appears to be a rather ordinary low surface brightness galaxy... with plenty of room for dark matter",
+        "claim_supported": "Paper B demonstrates the galaxy has normal properties and ample dark matter at 13 Mpc."
+      },
+      {
+        "chunk_id": "B5",
+        "paper": "B",
+        "citation_tag": "[Paper B, Chunk B5, pp. 1-2]",
+        "supporting_quote": "Both the absence of dark matter and the anomalous bright population of compact sources around [KKS2000]04 fully rely on the assumption that the galaxy is at a distance of 20 Mpc.",
+        "claim_supported": "The disagreement relies on the assumption of the 20 Mpc distance versus a closer distance."
+      }
+    ]
+  }
+}

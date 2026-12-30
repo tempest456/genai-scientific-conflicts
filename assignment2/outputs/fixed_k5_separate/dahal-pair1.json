@@ -1,0 +1,172 @@
+{
+  "pair_id": "dahal-pair1",
+  "run_name": "fixed_k5_separate",
+  "index_mode": "fixed",
+  "chunk_size": 1200,
+  "overlap": 200,
+  "top_k_per_paper": 5,
+  "query_mode": "separate",
+  "embed_model": "gemini-embedding-001",
+  "gen_model": "gemini-3.5-flash-lite",
+  "queries": {
+    "paper_a": "Paper: Growth in a Time of Debt. Core claim, dataset, experimental setup, quantitative results, tables, and conclusions. Abstract: We study economic growth and inflation at different levels of government and external debt. Our analysis is based on new data on forty-four countries spanning about two hundred years. The dataset incorporates over 3,700 annual observations covering a wide range of political systems, institutions, exchange rate arrangements, and historic circumstances. Our main findings are: First, the relationship between government debt and real GDP growth is weak for debt/GDP ratios below a threshold of 90 percent of GDP. Above 90 percent, median growth rates fall by one percent, and average growth falls considerably more. We find that the threshold for public debt is similar in advanced and emerging economies. Second, emerging markets face lower thresholds for external debt (public and private)\u2014which is usually denominated in a foreign currency. When external debt reaches 60 percent of GDP, annual growth declines by about two percent; for higher levels, growth rates are roughly cut in half. Third, there is no apparent contemporaneous link between inflation and public debt levels for the advanced countries as a group (some countries, such as the United States, have experienced higher inflation when debt/GDP is high). The story is entirely different for emerging markets, where inflation rises sharply as debt increases.",
+    "paper_b": "Paper: Does high public debt consistently stifle economic growth? A critique of Reinhart and Rogoff. Replication, critique, revised measurements, methods, quantitative results, tables, and conclusions challenging 'Growth in a Time of Debt'. Abstract: We replicate Reinhart and Rogoff (2010a and 2010b) and find that coding errors, selective exclusion of available data, and unconventional weighting of summary statistics lead to serious errors that inaccurately represent the relationship between public debt and GDP growth among 20 advanced economies in the post-war period. Our finding is that when properly calculated, the average real GDP growth rate for countries carrying a public-debt-to-GDP ratio of over 90 percent is actually 2.2 percent, not -0.1 percent as published in Reinhart and Rogoff. That is, contrary to RR, average GDP growth at public debt/GDP ratios over 90 percent is not dramatically different than when debt/GDP ratios are lower. We also show how the relationship between public debt and GDP growth varies significantly by time period and country. Overall, the evidence we review contradicts Reinhart and Rogoff's claim to have identified an important stylized fact, that public debt loads greater than 90 percent of GDP consistently reduce GDP growth."
+  },
+  "retrieved_paper_a": [
+    {
+      "chunk_id": "A1",
+      "global_index": 2,
+      "score": 0.8179,
+      "paper": "A",
+      "section": "ABSTRACT",
+      "page_start": 2,
+      "page_end": 3,
+      "page_label": "pp. 2-3",
+      "elements": [],
+      "text": "for external debt (public and private)\u2014which is usually denominated in a foreign currency. When external debt reaches 60 percent of GDP, annual growth declines by about two percent; for higher levels, growth rates are roughly cut in half. Third, there is no apparent contemporaneous link between inflation and public debt levels for the advanced countries as a group (some countries, such as the United States, have experienced higher inflation when debt/GDP is high). The story is entirely different for emerging markets, where inflation rises sharply as debt increases. Carmen M. Reinhart University of Maryland Department of Economics 4118D Tydings Hall College Park, MD 20742 and NBER creinhar@umd.edu Kenneth S. Rogoff Thomas D Cabot Professor of Public Policy Economics Department Harvard University Littauer Center 216 Cambridge, MA 02138-3001 and NBER krogoff@harvard.edu 2 In this paper, we exploit a new multi-country historical data set on central government debt as well as more recent data on external (public and private) debt to search for a systematic relationship between debt levels, growth and inflation. 1 Our main result is that whereas the link between growth and debt seems"
+    },
+    {
+      "chunk_id": "A2",
+      "global_index": 1,
+      "score": 0.8164,
+      "paper": "A",
+      "section": "ABSTRACT",
+      "page_start": 2,
+      "page_end": 3,
+      "page_label": "pp. 2-3",
+      "elements": [],
+      "text": "t permission provided that full credit, including \u00a9 notice, is given to the source. Growth in a Time of Debt Carmen M. Reinhart and Kenneth S. Rogoff NBER Working Paper No. 15639 January 2010, Revised January 2010 JEL No. E2,E3,E6,F3,F4,N10 We study economic growth and inflation at different levels of government and external debt. Our analysis is based on new data on forty-four countries spanning about two hundred years. The dataset incorporates over 3,700 annual observations covering a wide range of political systems, institutions, exchange rate arrangements, and historic circumstances. Our main findings are: First, the relationship between government debt and real GDP growth is weak for debt/GDP ratios below a threshold of 90 percent of GDP. Above 90 percent, median growth rates fall by one percent, and average growth falls considerably more. We find that the threshold for public debt is similar in advanced and emerging economies. Second, emerging markets face lower thresholds for external debt (public and private)\u2014which is usually denominated in a foreign currency. When external debt reaches 60 percent of GDP, annual growth declines by about two percent; for higher levels,"
+    },
+    {
+      "chunk_id": "A3",
+      "global_index": 3,
+      "score": 0.8161,
+      "paper": "A",
+      "section": "I. Introduction",
+      "page_start": 3,
+      "page_end": 5,
+      "page_label": "pp. 3-5",
+      "elements": [],
+      "text": "t data on external (public and private) debt to search for a systematic relationship between debt levels, growth and inflation. 1 Our main result is that whereas the link between growth and debt seems relatively weak at \u201cnormal\u201d debt levels, median growth rates for countries with public debt over 90 percent of GDP are roughly one percent lower than otherwise; average (mean) growth rates are several percent lower. Surprisingly, the relationship between public debt and growth is remarkably similar across emerging markets and advanced economies. Emerging markets do face a much more binding threshold for total gross external debt (public and private)\u2014which is almost exclusively denominated in a foreign currency. We find no systematic relationship between high debt levels and inflation for advanced economies as a group (albeit with individual country exceptions including the United States). By contrast, inflation rates are markedly higher in emerging market countries with higher public debt levels. Our topic would seem to be a timely one. Government debt has been soaring in the wake of the recent global financial maelstrom, especially in the epi-center countries. This might have been"
+    },
+    {
+      "chunk_id": "A4",
+      "global_index": 12,
+      "score": 0.7888,
+      "paper": "A",
+      "section": "III. Debt, Growth, and Inflation",
+      "page_start": 7,
+      "page_end": 21,
+      "page_label": "pp. 7-21",
+      "elements": [
+        "Figure 2"
+      ],
+      "text": "nnual observations are grouped into four categories, according to the ratio of debt-to GDP during that particular year as follows: years when debt to GDP levels were below 30 percent (low debt); years where debt/GDP was 30 to 60 percent (medium debt); 60 to 90 percent (high); and above 90 percent (very high). 5 The bars in Figure 2 show average and median GDP growth for each of the four debt categories. Note that of the 1186 annual observations, there are a significant number in each category, including 96 above 90 percent. (Recent observations in that top bracket come from Belgium, Greece, Italy, and Japan.) From the figure, it is evident that there is no obvious link between debt and growth until public debt reaches a threshold of 90 percent. The observations with debt to GDP over 90 percent have median growth roughly 1 percent lower than the lower debt burden groups and mean levels of growth almost 4 percent lower. (Using lagged debt should not dramatically change the picture.) The line in Figure 2 plots the median inflation for the different debt groupings\u2014which makes plain that there is no apparent pattern of simultaneous rising inflation and debt. 6 5 The four \u201cbuckets\u201d"
+    },
+    {
+      "chunk_id": "A5",
+      "global_index": 32,
+      "score": 0.7875,
+      "paper": "A",
+      "section": "V. Concluding Remarks",
+      "page_start": 23,
+      "page_end": 25,
+      "page_label": "pp. 23-25",
+      "elements": [],
+      "text": "ddition, for emerging markets, there appears to be a more stringent 23 threshold for total external debt/GDP (60 percent), that is also associated with adverse outcomes for growth. Seldom do countries simply \u201cgrow\u201d their way out of deep debt burdens. Why are there thresholds in debt, and why 90 percent? This is an important question that merits further research, but we would speculate that the phenomenon is closely linked to logic underlying our earlier analysis of \u201cdebt intolerance\u201d in Reinhart, Rogoff, and Savastano (2003). As we argued in that paper, debt thresholds are importantly country-specific and as such the four broad debt groupings presented here merit further sensitivity analysis. A general result of our \u201cdebt intolerance\u201d analysis, however, highlights that as debt levels rise towards historical limits, risk premia begin to rise sharply, facing highly indebted governments with difficult tradeoffs. Even countries that are committed to fully repaying their debts are forced to dramatically tighten fiscal policy in order to appear credible to investors and thereby reduce risk premia. The link between indebtedness and the level and volatility of sovereign risk premia is an"
+    }
+  ],
+  "retrieved_paper_b": [
+    {
+      "chunk_id": "B1",
+      "global_index": 35,
+      "score": 0.8321,
+      "paper": "B",
+      "section": "Abstract",
+      "page_start": 2,
+      "page_end": 2,
+      "page_label": "p. 2",
+      "elements": [],
+      "text": "Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff Thomas Herndon, Michael Ash and Robert Pollin April 2013 WORKING PAPER SERIESNumber 322 Gordon Hall 418 N orth Pleasant StreetAmherst, MA 01002 Phone: 413.545.6355 Fax: 413.577.0261peri@econs.umass.edu www. peri.umass.edu Does High Public Debt Consistently Sti\ufb02e Economic Growth? A Critique of Reinhart and Rogo\ufb00 Thomas Herndon\u2217 Michael Ash Robert Pollin April 15, 2013 JEL codes: E60, E62, E65 We replicate Reinhart and Rogo\ufb00(2010a and 2010b) and \ufb01nd that coding errors, selective exclusion of available data, and unconventional weighting of summary statistics lead to serious errors that inaccurately represent the relationship between public debt and GDP growth among 20 advanced economies in the post-war period. Our \ufb01nding is that when properly calculated, the average real GDP growth rate for countries carrying a public-debt-to-GDP ratio of over 90 percent is actually 2.2 percent, not \u22120.1 percent as published in Reinhart and Rogo\ufb00. That is, contrary to RR, average GDP growth at public debt/GDP ratios over 90 percent is not dramatically di\ufb00erent than when debt/GDP ratios are lower. We also show"
+    },
+    {
+      "chunk_id": "B2",
+      "global_index": 64,
+      "score": 0.8201,
+      "paper": "B",
+      "section": "Conclusion",
+      "page_start": 15,
+      "page_end": 16,
+      "page_label": "pp. 15-16",
+      "elements": [],
+      "text": "y identi\ufb01ed errors in RR, including spreadsheet errors, omission of available data, weighting, and transcription, reduced the measured average GDP growth of countries in the high public debt category. The full extent of those errors transforms the reality of modestly diminished average GDP growth rates for countries carrying high levels of public debt into a false image that high public debt ratios inevitably entail sharp declines in GDP growth. Moreover, as we show, there is a wide range of GDP growth performances at every level of public debt among the 20 advanced economies that RR survey. 9For econometricians a lesson from the problems in RR is the advantages of reproducible code relative to working spreadsheets. We are grateful to Reinhart and Rogo\ufb00for sharing the working spreadsheet, and we will make our simpli\ufb01ed version of the spreadsheet and R code that reproduces RR and corrected results available on our website. 14 RR\u2019s incorrect stylized fact has contributed substantially to ensuring that \u201ctraditional debt management issues should be at the forefront of public policy concerns\u201d (RR 2010a p. 578). Speci\ufb01cally, RR\u2019s \ufb01ndings have served as an intellectual bulwark in support"
+    },
+    {
+      "chunk_id": "B3",
+      "global_index": 39,
+      "score": 0.8142,
+      "paper": "B",
+      "section": "Introduction",
+      "page_start": 2,
+      "page_end": 15,
+      "page_label": "pp. 2-15",
+      "elements": [],
+      "text": "lable data, and unconventional weighting of summary 2 statistics lead to serious errors that inaccurately represent the relationship between public debt and growth among these 20 advanced economies in the post-war period. Our most basic \ufb01nding is that when properly calculated, the average real GDP growth rate for countries carrying a public debt-to-GDP ratio of over 90 percent is actually 2.2 percent, not \u22120.1 percent as RR claims. That is, contrary to RR, average GDP growth at public debt/GDP ratios over 90 percent is not dramatically di\ufb00erent than when public debt/GDP ratios are lower. We additionally refute the RR evidence for an \u201chistorical boundary\u201d around public debt/GDP of 90 percent, above which growth is substantively and non-linearly reduced. In fact, there is a major non-linearity in the relationship between public debt and GDP growth, but that non-linearity is between the lowest two public debt/GDP categories, 0\u201330 percent and 30\u201360 percent, a range that is not relevant to current policy debate. For the purposes of this discussion, we follow RR in assuming that causation runs from public debt to GDP growth. RR concludes, \u201cAt the very minimum, this would suggest that"
+    },
+    {
+      "chunk_id": "B4",
+      "global_index": 55,
+      "score": 0.8128,
+      "paper": "B",
+      "section": "Introduction",
+      "page_start": 2,
+      "page_end": 15,
+      "page_label": "pp. 2-15",
+      "elements": [
+        "Table 3",
+        "Figure 1"
+      ],
+      "text": "the excluded years for New Zealand is greatly ampli\ufb01ed when equal country weighting assigns 14.3 percent (1/7) of the weight for the average to the single year in which New Zealand is included in the above-90-percent public debt/GDP group. This one year is when GDP growth in New Zealand was \u22127.6 percent. The exclusion of years coupled with the country\u2014as opposed to country-year\u2014weighting alone accounts for almost \u22122 percentage points of under-measured GDP growth. The spreadsheet and transcription errors account for an additional \u22120.4 percentage point. In total, as we show in Table 3, actual average real growth in the high public debt category is +2.2 percent per year compared to the \u22120.1 percent per year published in RR. The actual gap between the highest and next highest debt/GDP categories is 1.0 percentage point (i.e., 3.2 percent less 2.2 percent). In other words, with their estimate that average GDP growth in the above-90-percent public debt/GDP group is \u22120.1 percent, RR overstates the gap by 2.3 percentage points or a factor of nearly two and a half. Figure 1 presents all of the country-year data, as continuous real GDP growth rates plotted against public debt/GDP"
+    },
+    {
+      "chunk_id": "B5",
+      "global_index": 48,
+      "score": 0.8062,
+      "paper": "B",
+      "section": "Introduction",
+      "page_start": 2,
+      "page_end": 15,
+      "page_label": "pp. 2-15",
+      "elements": [],
+      "text": "respect to economic relationships. This spreadsheet error, compounded with other errors, is responsible for a \u22120.3 percentagepoint error in RR\u2019s published average real GDP growth in the highest public debt/GDP category. It also overstates growth in the lowest public debt/GDP category (0 to 30 percent) by +0.1 percentage point and understates growth in the second public debt/GDP category (30 to 60 percent) by \u22120.2 percentage point. Unconventional weighting of summary statistics RR adopts a non-standard weighting methodology for measuring average real GDP growth within their four public debt/GDP categories. After assigning each country-year to one of four public debt/GDP groups, RR calculates the average real GDP growth for each country within the group, that is, a single average value for the country for all the years it appeared in the category. For example, real GDP growth in the UK averaged 2.4 percent per year during the 19 years that the UK appeared in the highest public debt/GDP category while real GDP growth for the US averaged \u22122.0 percent per year during the 4 years that the US appeared in the highest category. The country averages within each group were then averaged,"
+    }
+  ],
+  "prediction": {
+    "conflicting_claim": "Whether public debt-to-GDP ratios exceeding 90 percent lead to a dramatic decline in average real GDP growth (e.g., to negative or near-zero rates, as claimed by Paper A) or whether growth remains robust at around 2.2 percent (as claimed by Paper B due to corrections of coding errors, data exclusions, and weighting).",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A claims that when public debt reaches a threshold of 90 percent of GDP, median growth falls and average real GDP growth drops substantially [Paper A, ABSTRACT, pp. 2-3]. In contrast, Paper B attempts to replicate Paper A using their working spreadsheet and finds that coding errors, data exclusions, and unconventional weighting led to serious errors [Paper B, Abstract, p. 2]. Paper B reports that the actual average real GDP growth rate for countries carrying a public debt-to-GDP ratio over 90 percent is 2.2 percent rather than the -0.1 percent published by Paper A [Paper B, Introduction, pp. 2-15].",
+    "used_chunks": [
+      {
+        "chunk_id": "A2",
+        "paper": "A",
+        "citation_tag": "[Paper A, ABSTRACT, pp. 2-3]",
+        "supporting_quote": "Above 90 percent, median growth rates fall by one percent, and average growth falls considerably more.",
+        "claim_supported": "Paper A's claim that growth falls substantially at public debt levels above 90 percent."
+      },
+      {
+        "chunk_id": "B1",
+        "paper": "B",
+        "citation_tag": "[Paper B, Abstract, p. 2]",
+        "supporting_quote": "We replicate Reinhart and Rogoff(2010a and 2010b) and find that coding errors, selective exclusion of available data, and unconventional weighting of summary statistics lead to serious errors",
+        "claim_supported": "Paper B's replication attempt finding methodological and coding errors in Paper A."
+      },
+      {
+        "chunk_id": "B3",
+        "paper": "B",
+        "citation_tag": "[Paper B, Introduction, pp. 2-15]",
+        "supporting_quote": "Our most basic finding is that when properly calculated, the average real GDP growth rate for countries carrying a public debt-to-GDP ratio of over 90 percent is actually 2.2 percent, not \u22120.1 percent as RR claims.",
+        "claim_supported": "Paper B's corrected average growth rate for the high public debt category."
+      }
+    ]
+  }
+}
