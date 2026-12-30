@@ -1,3 +1,4 @@
+Assignment 1 and 2
 # Assignment 1: Detecting Scientific Conflicts with Prompting
 
 Course: **Engineering with Generative AI (Winter Semester 2026/27)**  
